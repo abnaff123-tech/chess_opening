@@ -108,6 +108,6 @@ main>div:nth-child(2)>*{margin:0;flex-shrink:0}
 #moves button{border:0;background:none;font-weight:600}#moves button.on{background:#4b4844}
 #tree button{border:1px solid transparent;background:none;font-weight:500}#tree button.on{border-color:#81b64c;background:#81b64c33}
 
-/* ---- Formerly inline styles in index.html (optional here) ---- */
+/* ---- Formerly inline styles in index.html ---- */
 #name{margin:0;font-size:1.15rem}
 footer{text-align:center;padding:8px}

@@ -4,7 +4,7 @@
    Requires chess.js (0.10.3) to be loaded before this file:
 
      <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
-     <script src="app.js"></script>
+     <script src="script.js"></script>
 
    All DOM ids expected: board, name, note, msg, chat, q, ask, askrow,
    coachOn, moves, tree, stats, pick, back, next, hint, reveal,
